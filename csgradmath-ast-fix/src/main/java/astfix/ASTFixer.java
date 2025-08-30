@@ -15,11 +15,13 @@ import java.nio.file.Paths;
 
 public class ASTFixer {
     public static void main(String[] args) throws IOException {
-        if (args.length != 1) {
+        if (args.length < 1) {
             System.err.println("Usage: ASTFixer <path-to-CSGradMath.java>");
             System.exit(1);
         }
-        Path inputPath = Paths.get(args[0]).toAbsolutePath();
+
+        // Join arguments to support file paths containing spaces.
+        Path inputPath = Paths.get(String.join(" ", args)).toAbsolutePath();
         String code = Files.readString(inputPath);
 
         CompilationUnit cu = StaticJavaParser.parse(code);
