@@ -2,6 +2,26 @@
 
 # 
 
+"C:\Users\Kevin Bell\.jdks\ms-21.0.8\bin\java.exe" "-javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2025.2\lib\idea_rt.jar=64692" -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath "C:\Users\Kevin Bell\IdeaProjects\csgradmath-ast-fix\target\classes;C:\Users\Kevin Bell\.m2\repository\com\github\javaparser\javaparser-core\3.25.10\javaparser-core-3.25.10.jar" astfix.ASTFixer C:\Users\Kevin Bell\IdeaProjects\csgradmath-ast-fix\input\CSGradMath.java
+public class CSGradMath {
+
+    public int Add(int a, int b) {
+        int sum = 0;
+        sum = a + b;
+        return sum;
+    }
+
+    public int Subtract(int a, int b) {
+        int ans = 0;
+        ans = a - b;
+        return ans;
+    }
+}
+
+Wrote fixed file: C:\Users\Kevin Bell\IdeaProjects\csgradmath-ast-fix\input\CSGradMath.fixed.java
+
+Process finished with exit code 0
+
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
 
